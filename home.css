@@ -1,0 +1,132 @@
+
+•	{
+    Margin: 0;
+    Padding: 0;
+    Box-sizing: border-box;
+    Font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+Body {
+    Background-color: #000;
+    
+    Color: white;
+}
+
+
+.hero-section {
+    Height: 100vh;
+    Width: 100%;
+    background-image: url(../image/home.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+
+.navbar {
+    Position: absolute;
+     Top: 0;
+    Left: 0;
+    Width: 100%;
+    Display: flex;
+    Justify-content: space-between;
+    Align-items: center;
+    Padding: 20px 8%;
+    Background: rgba(7, 7, 7, 0.2);
+}
+
+ 
+.logo {
+    Font-size: 32px;
+    Font-weight: bold;
+    Color: #ff7200;
+    Cursor: pointer;
+}
+
+
+.dot {
+    Color: #fff;
+}
+
+.nav-links {
+    List-style: none;
+    Display: flex;
+}
+
+.nav-links li {
+    Margin-left: 30px;
+}
+
+.nav-links a {
+    Text-decoration: none;
+    Color: #fff;
+    Font-weight: bold;
+    Transition: 0.3s ease;
+    Font-size: 14px;
+}
+
+.nav-links a:hover {
+    Color: #ff7200;
+}
+
+
+.content {
+    Max-width: 600px;
+    Text-align: Left;
+}
+
+.content h1 {
+    Font-size: 55px;
+    Line-height: 1.2;
+    Margin-bottom: 20px;
+}
+
+.highlight {
+    Color: #ff7200;
+}
+
+.content p {
+    Font-size: 18px;
+    Line-height: 1.6;
+    Margin-bottom: 30px;
+    Color: #ddd;
+}
+
+
+.join-btn {
+    Width: 160px;
+    Height: 50px;
+    Background: #ff7200;
+    Border: none;
+    Color: #fff;
+    Font-size: 18px;
+    Font-weight: bold;
+    Border-radius: 5px;
+    Cursor: pointer;
+    Transition: 0.4s ease;
+}
+
+.join-btn:hover {
+    Background: #fff;
+    Color: #ff7200;
+}
+
+
+@media (max-width: 768px) {
+    .nav-links {
+        Display: none; 
+    }
+    
+    .content h1 {
+        Font-size: 35px;
+    }
+    
+    .content p {
+        Font-size: 16px;
+    }
+}
+
+

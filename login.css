@@ -1,0 +1,132 @@
+
+•	{
+    Margin: 0;
+    Padding: 0;
+    Box-sizing: border-box;
+    Font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+Body {
+    Height: 100vh;
+    Display: flex;
+    Justify-content: center;
+    Align-items: center;
+    
+    background-image: linear-gradient(to bottom, #269c4b , #105380 );
+    Background-attachment: fixed;
+}
+
+
+.login-box {
+    Background: white;
+    Padding: 40px 30px;
+    Width: 350px;
+    Border-radius: 10px;
+    Box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    Text-align: center;
+    Transition: transform 0.3s ease; 
+}
+
+.login-box:hover {
+    Transform: translateY(-10px); 
+}
+ 
+
+
+.avatar {
+    Width: 100px;
+    Height: 100px;
+     Margin: 0 auto  ;
+    Border-radius: 50%;
+    Overflow: hidden;
+    
+}
+
+ 
+.avatar img {
+    Width: 100%;
+    Height: auto;
+}
+
+   
+
+H2 {
+    Color: #888;
+    Text-transform: lowercase;
+    Margin-bottom: 25px;
+    Font-weight: 300;
+    Font-size: 28px;
+}
+
+
+.input-group {
+    Margin-bottom: 20px;
+    Border-bottom: 2px solid #4db8ff;
+    Display: flex;
+    Align-items: center;
+    Padding: 5px;
+    Transition: all 0.3s ease;
+}
+
+.input-group i {
+    Color: #4db8ff;
+    Margin-left: 10px;
+}
+
+.input-group input {
+    Border: none;
+    Outline: none;
+    Width: 100%;
+    Padding: 8px;
+    Font-size: 14px;
+}
+
+
+.input-group:focus-within {
+    Transform: scale(1.02); 
+}
+
+
+.login-btn {
+    Width: 100%;
+    Padding: 12px;
+    Background-color: #4db8ff;
+    Border: none;
+    Border-radius: 25px;
+    Color: white;
+    Font-size: 16px;
+     
+    Margin-top: 10px;
+    Transition: background 0.3s, transform 0.2s;
+}
+
+.login-btn:hover {
+    Background-color: #2fb379;
+    Transform: scale(0.98); 
+}
+
+
+.footer-links {
+    Display: flex;
+    Justify-content: space-between;
+    Margin-top: 20px;
+    Font-size: 12px;
+    Color: #777;
+}
+
+.footer-links a {
+    Color: #555;
+    Text-decoration: none;
+}
+
+.footer-links a:hover {
+    Text-decoration: underline;
+}
+
+
+@media (max-width: 400px) {
+    .login-box {
+        Width: 90%;
+    }
+}
+
